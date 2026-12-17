@@ -172,6 +172,18 @@ format". Make a new wallet.
 Lightning node controlled over Nostr. It runs on signet: point it at
 your node from step 2 and fund it from the faucet.
 
+There is no package for it yet. It builds from public source with a
+stock Rust toolchain:
+
+```sh
+git clone https://github.com/DarkWebDivingClub/dln-node
+cd dln-node
+cargo build --release
+```
+
+Its README covers the config. The node holds its own keys, in
+`keys_seed` in its data directory: back that file up.
+
 ## How the faucet works
 
 [`nostr-faucet`](https://github.com/DarkWebDivingClub/nostr-faucet)
